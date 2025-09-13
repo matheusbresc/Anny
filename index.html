@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Aniversário Nana 🎉</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e2c2c, #b22222);
+    color: white;
+    overflow-y: auto; /* permite rolagem da página */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.photos {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 50px 20px 50px;
+}
+
+.photo-box {
+    width: 200px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: -250px auto 0 auto;
+    gap: 15px;
+}
+
+button {
+    font-size: 1.5em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #fff;
+    color: #4e2c2c;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffe680;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #FFD700;
+    top: 0;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(100vh) rotate(360deg); }
+}
+
+.message {
+    font-size: 1.2em;
+    margin: 20px;
+    text-align: left;
+    /* fundo removido e sem scroll interno */
+}
+
+@media (max-width: 600px) {
+    .photos {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .center-content {
+        margin: -100px auto 0 auto;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Parabéns minha princesa! 🎉</h1>
+
+<div class="photos">
+    <div class="photo-box">
+        <img src="fotos/Anny1.jpg" alt="Foto 1">
+    </div>
+    <div class="photo-box">
+        <img src="fotos/Anny2.jpg" alt="Foto 2">
+    </div>
+</div>
+
+<div class="center-content">
+    <div class="message">Uma mensagem especial pra você!</div>
+    <button id="presentButton">🎁 Abrir Presente</button>
+</div>
+</div>
+
+<script>
+const button = document.getElementById('presentButton');
+
+button.addEventListener('click', () => {
+    for(let i=0; i<100; i++){
+        const confetti = document.createElement('div');
+        confetti.classList.add('confetti');
+        confetti.style.left = Math.random() * window.innerWidth + 'px';
+        confetti.style.background = `hsl(${Math.random()*360}, 100%, 50%)`;
+        confetti.style.width = confetti.style.height = Math.random()*8 + 5 + 'px';
+        confetti.style.animationDuration = 2 + Math.random()*3 + 's';
+        document.body.appendChild(confetti);
+        setTimeout(() => { confetti.remove() }, 5000);
+    }
+
+    const container = document.querySelector('.container');
+    container.innerHTML = `
+        <h1>Feliz Aniversário! 🎉</h1>
+        <div class="message">
+Oi Anny! 🎉
+
+Finalmente chegou o seu aniversário e estou tão feliz de participar dessa data tão especial da sua vida. Me sinto grato e agradeço a Deus todo dia por ter te conhecido. Você é a mulher mais esforçada e incrível que eu conheço. Tenho tanto orgulho de você, de tudo que você vem construindo, de poder estar ao seu lado e assistir a tudo que você tem feito.
+
+Acho que falo por todos: você só traz orgulho e felicidade para quem tem o privilégio de te ter por perto, e eu sou uma dessas pessoas. Desde que você entrou na minha vida, tudo tem sido melhor. Você me mudou, mesmo que tenha sido nos mínimos detalhes. Você estava lá e fez parte disso. Sou muito grato a você, Anny. Obrigado por tudo! ❤️
+
+Espero que o que a gente tem nunca acabe. Eu te amo e quero poder acordar todos os dias e tirar um sorriso do seu rosto. Quero olhar para esses olhos pelo resto da minha vida. Você é a mini mulher mais incrível do mundo. Vou estar sempre com você, nunca vou te deixar ou abandonar. Prometo sempre estar ao seu lado.
+
+Amo seu jeito, amo seus defeitos, amo como você sempre consegue contagiar a todos com essa alegria que você tem. Amo como você cuida das pessoas que ama, amo o jeito que você olha para as criancinhas no trabalho, amo o jeito que você me trata, amo o jeito que você me enxerga. Eu amo tudo em você, cada detalhe lindo que você tem: seus cabelos lisos, seus olhos castanhos escuros, sua meia rosa com seu All Star “podre”… tudo! 😍
+
+Sou apaixonado por cada detalhe, e você, em tão pouco tempo, se tornou a parte mais bonita do meu dia e da minha alma. Você foi de nada para ser tudo. Você está lá comigo sempre, mesmo com nossos problemas e sem saber o que vai acontecer. Eu quero você mais que tudo nesse mundo e estar com você comemorando os seus 18 anos 🎂, um marco lindo na sua vida. É algo maravilhoso para mim.
+
+Estou muito feliz por você ter me escolhido. Obrigado, Anny, por mudar a vida desse homem perdido e obrigado por ressignificar uma data que sempre machucava ele aos poucos. Obrigado por tudo!
+
+E é chorando que eu encerro essa mensagem. Eu sei que não falei nem a metade do que sinto, mas é isso. Feliz aniversário, Nana! 🥳
+
+Aproveite seu dia, sua viagem e sua vida. Que Deus te abençoe nesse seu novo marco, que te dê sabedoria e que sempre esteja com você. Parabéns, Nana! Eu te amo! 💖
+        </div>
+        <a href="musica.html"><button>Ver Música & Fotos</button></a>
+    `;
+});
+</script>
+</body>
+</html>
